@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-09-22",
+  "fetched_at": "2026-12-08",
   "index_url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/calculators-and-resources/tenancy-forms",
-  "sha256": "cf7b884b2e5ed6604a3b2273425670f97b3a348f01f253497bc096db3b051923",
+  "sha256": "a7edc4f52d9cd4457e965a08ed9d010078fb8f7fcdde9ed89b1529de8fd5e104",
   "forms": [
     {
       "id": "RTB-1",
@@ -57,6 +57,11 @@
       "id": "RTB-12L-EXH",
       "form_name": "Landlord's Application for Dispute Resolution Expedited Hearing",
       "official_url": "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/forms/rtb12lexh.pdf"
+    },
+    {
+      "id": "RTB-12L-EXHSH",
+      "form_name": "Landlord's Application for Dispute Resolution Expedited Hearing in Supportive Housing",
+      "official_url": "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/forms/rtb12lexhsh.pdf"
     },
     {
       "id": "RTB-12L-O",
@@ -222,6 +227,11 @@
       "id": "RTB-43",
       "form_name": "Digital Evidence Details",
       "official_url": "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/forms/rtb43.pdf"
+    },
+    {
+      "id": "RTB-44",
+      "form_name": "Landlord's Proof of Service Direct Request Proceeding",
+      "official_url": "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/forms/rtb44.pdf"
     },
     {
       "id": "RTB-45",

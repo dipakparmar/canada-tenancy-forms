@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-09-22",
+  "generated_at": "2026-12-08",
   "source": {
     "publisher": "Province of British Columbia — Residential Tenancy Branch",
     "index_url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/calculators-and-resources/tenancy-forms",
-    "snapshot_sha256": "35ad874008ca6ad82f3b114524ed6ab1da742f3fcd4a056301ec630d6945c6dd"
+    "snapshot_sha256": "a7edc4f52d9cd4457e965a08ed9d010078fb8f7fcdde9ed89b1529de8fd5e104"
   },
   "dataset": {
     "id": "bc-rtb-forms-catalog",
@@ -134,7 +134,7 @@
         "Official RTB forms index",
         "Residential Tenancy Regulation standard terms"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-2",
@@ -157,7 +157,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-5",
@@ -184,7 +184,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-6",
@@ -209,7 +209,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-7",
@@ -237,7 +237,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-8",
@@ -266,7 +266,7 @@
         "Official RTB forms index",
         "RTB-8 official PDF"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-9",
@@ -292,7 +292,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-10",
@@ -339,7 +339,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-12L-CT",
@@ -347,7 +347,7 @@
       "status": "active",
       "category": "dispute_resolution",
       "matter_type": "dispute_resolution",
-      "current_version": "2025-06",
+      "current_version": "2026-12",
       "official_url": "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/forms/rtb12lct.pdf",
       "official_index_url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/calculators-and-resources/tenancy-forms",
       "initiating_party": "landlord",
@@ -372,7 +372,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-12L-DR",
@@ -400,7 +400,7 @@
         "Official RTB forms index",
         "RTB-12L-DR official PDF"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-12L-EXH",
@@ -425,7 +425,23 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
+    },
+    {
+      "id": "RTB-12L-EXHSH",
+      "form_name": "Landlord's Application for Dispute Resolution Expedited Hearing in Supportive Housing",
+      "status": "active",
+      "category": "unclassified",
+      "matter_type": "unclassified",
+      "current_version": "2026-12",
+      "official_url": "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/forms/rtb12lexhsh.pdf",
+      "official_index_url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/calculators-and-resources/tenancy-forms",
+      "initiating_party": "other",
+      "parties": [],
+      "property_manager_role": "unreviewed",
+      "use_when": "Needs human classification.",
+      "related_forms": [],
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-12L-O",
@@ -451,7 +467,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-12L-PT",
@@ -459,7 +475,7 @@
       "status": "active",
       "category": "dispute_resolution",
       "matter_type": "dispute_resolution",
-      "current_version": "2023-05",
+      "current_version": "2026-12",
       "official_url": "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/forms/rtb12lpt.pdf",
       "official_index_url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/calculators-and-resources/tenancy-forms",
       "initiating_party": "landlord",
@@ -478,7 +494,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-12T-CT",
@@ -486,7 +502,7 @@
       "status": "active",
       "category": "dispute_resolution",
       "matter_type": "dispute_resolution",
-      "current_version": "2025-06",
+      "current_version": "2026-12",
       "official_url": "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/forms/rtb12tct.pdf",
       "official_index_url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/calculators-and-resources/tenancy-forms",
       "initiating_party": "tenant",
@@ -506,7 +522,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-12T-DR",
@@ -533,7 +549,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-12T-EXH",
@@ -541,7 +557,7 @@
       "status": "active",
       "category": "dispute_resolution",
       "matter_type": "dispute_resolution",
-      "current_version": "2023-09",
+      "current_version": "2026-12",
       "official_url": "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/forms/rtb12texh.pdf",
       "official_index_url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/calculators-and-resources/tenancy-forms",
       "initiating_party": "tenant",
@@ -558,7 +574,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-12T-O",
@@ -584,7 +600,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-12T-PT",
@@ -592,7 +608,7 @@
       "status": "active",
       "category": "dispute_resolution",
       "matter_type": "dispute_resolution",
-      "current_version": "2022-03",
+      "current_version": "2026-12",
       "official_url": "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/forms/rtb12tpt.pdf",
       "official_index_url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/calculators-and-resources/tenancy-forms",
       "initiating_party": "tenant",
@@ -612,7 +628,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-13",
@@ -637,7 +653,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-17",
@@ -662,7 +678,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-18",
@@ -686,7 +702,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-19",
@@ -710,7 +726,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-21",
@@ -734,7 +750,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-22",
@@ -758,7 +774,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-24",
@@ -785,7 +801,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-26",
@@ -812,7 +828,7 @@
         "Official RTB forms index",
         "RTB-26 official PDF"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-27",
@@ -839,7 +855,7 @@
         "Official RTB forms index",
         "RTB-27 official PDF"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-28",
@@ -889,7 +905,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-30",
@@ -917,7 +933,7 @@
         "Official RTB forms index",
         "RTB-30 official PDF"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-31",
@@ -941,7 +957,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-32L",
@@ -1014,7 +1030,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-33",
@@ -1038,7 +1054,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-33S",
@@ -1064,7 +1080,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-34",
@@ -1091,7 +1107,7 @@
         "Official RTB forms index",
         "RTB-12L-DR requirements"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-35",
@@ -1115,7 +1131,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-36",
@@ -1140,7 +1156,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-37",
@@ -1166,7 +1182,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-38",
@@ -1191,7 +1207,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-40",
@@ -1216,7 +1232,7 @@
         "Official RTB forms index",
         "RTB-40 official PDF"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-41",
@@ -1241,7 +1257,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-42L",
@@ -1266,7 +1282,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-42O",
@@ -1294,7 +1310,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-42T",
@@ -1319,7 +1335,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-43",
@@ -1344,7 +1360,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-44",
@@ -1366,7 +1382,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-45",
@@ -1390,7 +1406,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-46",
@@ -1416,7 +1432,7 @@
         "Official RTB forms index",
         "RTB-12L-DR official PDF"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-47",
@@ -1442,7 +1458,7 @@
         "Official RTB forms index",
         "RTB-47 official PDF"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-49",
@@ -1464,7 +1480,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-50",
@@ -1488,7 +1504,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-51",
@@ -1513,7 +1529,7 @@
         "Official RTB forms index",
         "RTB-51 official PDF"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-52",
@@ -1538,7 +1554,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-53-P1",
@@ -1563,7 +1579,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-53-P1D",
@@ -1587,7 +1603,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-53-P2",
@@ -1612,7 +1628,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-53-P2D",
@@ -1636,7 +1652,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-53-P3",
@@ -1661,7 +1677,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-53-P3D",
@@ -1685,7 +1701,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-54",
@@ -1707,7 +1723,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-55",
@@ -1733,7 +1749,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-56",
@@ -1780,7 +1796,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-56B",
@@ -1806,7 +1822,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-57",
@@ -1831,7 +1847,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-58",
@@ -1854,7 +1870,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-59",
@@ -1878,7 +1894,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-60",
@@ -1907,7 +1923,7 @@
         "Official RTB forms index",
         "RTB-60 official PDF"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     },
     {
       "id": "RTB-61",
@@ -1934,7 +1950,7 @@
       "source_basis": [
         "Official RTB forms index"
       ],
-      "last_verified": "2026-09-22"
+      "last_verified": "2026-12-08"
     }
   ]
 }
